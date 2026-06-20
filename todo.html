@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TODO LIST</title>
+    <link rel="stylesheet" href="todo.css">
+</head>
+<body>
+    
+    <div class="cointainer">
+        <h1>TODO LIST</h1>
+        <marquee behavior="" direction="">zchdhh</marquee>
+        <input type="text" placeholder="Enter your Work" id="name">
+        <button onclick="myFunction()">ADD</button>
+        <button onclick="let cc =     document.querySelector('#output').innerHTML += 'NUll';
+">Delete </button>
+        
+    </div>
+
+    <p id="output"></p>
+
+    <script>
+       function myFunction(){
+    
+    let inputValue = document.querySelector('#name').value;
+    document.querySelector('#output').innerHTML += inputValue;
+}
+
+    </script>
+
+</body>
+</html>
